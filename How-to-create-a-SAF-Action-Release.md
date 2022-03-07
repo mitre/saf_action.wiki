@@ -1,7 +1,7 @@
 You may be creating a release of the SAF Action so that it includes the latest SAF CLI node module dependency, includes new updates to the action itself, or both! Check out the following instructions to make sure you include the latest dependencies, any changes you may have committed, and the appropriate tags when making a release.
 
 <details>
-  <summary>1. Ensure you have the most recent commits to saf_action locally.</summary>
+  <summary>1. Ensure you have the most recent commits to the SAF Action locally.</summary>
 
    - Run `git clone <repo>` or `git pull` if this repository is already cloned locally. 
 </details>
