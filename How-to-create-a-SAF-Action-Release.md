@@ -1,4 +1,4 @@
-# Creating a Release
+## Creating a Release
 
 You may be creating a release of the SAF Action so that it includes the latest SAF CLI node module dependency, includes new updates to the action itself, or both! Check out the following instructions to make sure you include the latest dependencies, any changes you may have committed, and the appropriate tags when making a release.
 
@@ -23,7 +23,7 @@ This version should be the latest version of the SAF Action, found under the "Re
 </details>
 
 <details>
-  <summary>3. Update `package.json` file and node modules.</summary>
+  <summary>3. Update package.json file and node modules.</summary>
 
    - Remove old node modules: `rm -rf node_modules/*`
    - Update `package.json` file to include the latest SAF CLI version and the new SAF Action version number that you want to release (determined in step 2).
