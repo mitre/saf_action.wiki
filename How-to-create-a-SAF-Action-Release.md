@@ -1,56 +1,75 @@
-You may be creating a release of the SAF Action so that it includes the latest SAF CLI node module dependency, includes new updates to the action itself, or both! Check out the following instructions to make sure you include the latest dependencies, any changes you may have committed, and the appropriate tags when making a release.
+The SAF Action allows the automation of building, testing, and deployment of the SA CLI pipeline. 
+To create a release of the SAF Action so that it includes the latest SAF CLI node module dependency, new updates or functionality, following the instruction posted here. 
 
+These instructions ensures that the latest dependencies, or any changes are included, and the appropriate tags when making a release are specified.
+
+Follow the steps listed below:
 <details>
   <summary>1. Ensure you have the most recent commits to the SAF Action locally.</summary>
 
-   - Run `git clone <repo>` or `git pull` if this repository is already cloned locally. 
+  - If this is the first time accessing the repository run:
+    - `git clone <repo>`
+  - If the repository was previously cloned locally run:
+    - `git pull`  
 </details>
 
 <details>
   <summary>2. Determine the new SAF Action version.</summary>
 
-This version should be the latest version of the SAF Action, found under the "Releases" section of the main GitHub page, with an incremented patch, minor, or major version number depending on the type of change. The SAF Action major version should correspond to the SAF CLI major version in its dependencies. Minor and patch versions need not match.
+To determine the new SAF Action version number, first identify the latest version of the SAF Action, found under the `Releases` section of the main [GitHub page](https://github.com/mitre/saf_action), then determine what segment of the version need to be incremented depending on the type of change. The SAF Action major version should correspond to the SAF CLI major version in its dependencies. Minor and patch versions need not match (SAF CLI to SAF Actions).
 
-| UPDATE | NEW SAF Action VERSION NUMBER |
+The SAF Action and SAF CLI versioning follow the guidelines provided [Semantic Versioning 2.0.0](https://semver.org/)
+
+The table below indicates how and what segment of the SAF Actions version number should be incremented based on applied changes to the SAF CLI:
+| UPDATE  | SAF Action VERSION NUMBER |
 | --- | --- |
-| SAF CLI new patch version | Bump SAF Action patch version |
-| SAF CLI new minor version | Bump SAF Action minor version |
-| SAF CLI new major version | Bump SAF Action major version |
-| SAF Action functionality change | Bump SAF Action according to [semantic versioning standards](https://semver.org/) |
+| SAF CLI new patch version | Increment SAF Action patch version |
+| SAF CLI new minor version | Increment SAF Action minor version |
+| SAF CLI new major version | Increment SAF Action major version |
 
 </details>
 
 <details>
   <summary>3. Update package.json file and node modules.</summary>
 
-   - Remove old node modules: `rm -rf node_modules/*`
-   - Update `package.json` file to include the latest SAF CLI version and the new SAF Action version number that you want to release (determined in step 2).
+  The `node_modules` directory and the `package.json` must be update to reflect modification made to the SAF Action versioning.  
+   - Remove the current node_modules directory: `rm -rf node_modules/*`
+
+     ![image](https://user-images.githubusercontent.com/13986875/157321231-f5142eaf-bb89-4ed8-9051-39767cc0ca8a.png)
+
+   - Update `package.json` file to include the latest SAF CLI version and the new SAF Action version number that you want to release (determined in step 2). In this example we assume that the CLI Action version was update to `1.3.0`
+     ![image](https://user-images.githubusercontent.com/13986875/157323028-ada0bd6b-074d-4790-8a97-1bc420745406.png)
+
    - Rebuild node modules: `npm i`
+     ![image](https://user-images.githubusercontent.com/13986875/157323944-488e9c1e-f3ee-484f-bd30-6fd828852a77.png)
+
    - add changes: `git add .`
+   ![image](https://user-images.githubusercontent.com/13986875/157324362-d89bbefd-61bd-4f58-9e8c-6e980e74eaf6.png)
+
    - commit changes: `git commit -m "Updated node modules to use new SAF CLI version and updated SAF Action version number"`
-</details>
+   
+   ![image](https://user-images.githubusercontent.com/13986875/157331415-5ffc8590-cf72-4159-9567-e269a0a537fa.png)
 
-CHOOSE STEP 4 DIRECTIONS:
-<details>
-   <summary>4. For updating MINOR or PATCH version change:</summary>
-
-   4. Create a release tag with annotations by doing the following. The annotation will be displayed in the release notes.
-      - (You can view SAF Action tags by writing `git tag`)
-      - Add the new release tag from step 2 (ex tag name full: `v1.2.1`) with an annotation. This tag name full is the new version of the SAF Action, and is only required to have the same major version number as the SAF CLI, but can have different minor or patch numbers.
-         - Ex: `git tag -a -m "Using SAF CLI verion v1.0.6" <tagNameFull>`
-      - Delete previous major release tag (ex tag name major: `v1`) by running
-         - Ex: `git push origin :refs/tags/<tagNameMajor>`
-      - Re-add the major release tag (ex tag name major: `v1`) to reference the latest SAF Action semantic version tag. You can use the same annotation. Notice this includes a force flag: `-f`.
-         - Ex: `git tag -f -a -m "Using SAF CLI verion v1.0.6" <tagNameMajor>`
-      - Push the tags to the remote repository. Branch should be `main`. `git push --atomic origin <branch name> <tagNameFull> <tagNameMajor>`
 </details>
 
 <details>
-   <summary>4. For updating MAJOR version change:</summary>
+  <summary>4. Updated SAF Action version based of the following criteria.</summary>
 
-4. Create a release tag with annotations by doing the following. The annotation will be displayed in the release notes.
-   - (You can view SAF Action tags by writing `git tag`)
-   - Add the new release tag from step 2 (ex tag name full: `v1.2.1`) with an annotation. This tag name full is the new version of the SAF Action, and is only required to have the same major version number as the SAF CLI, but can have different minor or patch numbers.
+  **a. For updating MINOR or PATCH version change:**
+  - Create a release tag with annotations by doing the following. The annotation will be displayed in the release notes.
+    - (You can view SAF Action tags by writing `git tag`)
+    - Add the new release tag from step 2 (ex tag name full: `v1.2.1`) with an annotation. This tag name full is the new version of the SAF Action, and is only required to have the same major version number as the SAF CLI, but can have different minor or patch numbers.
+      - Ex: `git tag -a -m "Using SAF CLI verion v1.0.6" <tagNameFull>`
+    - Delete previous major release tag (ex tag name major: `v1`) by running
+      - Ex: `git push origin :refs/tags/<tagNameMajor>`
+    - Re-add the major release tag (ex tag name major: `v1`) to reference the latest SAF Action semantic version tag. You can use the same annotation. Notice this includes a force flag: `-f`.
+       - Ex: `git tag -f -a -m "Using SAF CLI verion v1.0.6" <tagNameMajor>`
+    - Push the tags to the remote repository. Branch should be `main`. `git push --atomic origin <branch name> <tagNameFull> <tagNameMajor>`
+
+  **b. For updating MAJOR version change:**
+  - Create a release tag with annotations by doing the following. The annotation will be displayed in the release notes.
+    - (You can view SAF Action tags by writing `git tag`)
+    - Add the new release tag from step 2 (ex tag name full: `v1.2.1`) with an annotation. This tag name full is the new version of the SAF Action, and is only required to have the same major version number as the SAF CLI, but can have different minor or patch numbers.
       - Ex: `git tag -a -m "Using SAF CLI verion v1.0.6" <tagNameFull>`
    - Add the major release tag (ex tagNameMajor: `v1`) to reference the latest SAF Action semantic version tag. You can use the same annotation.
       - Ex: `git tag -f -a -m "Using SAF CLI verion v1.0.6" <tagNameMajor>`
