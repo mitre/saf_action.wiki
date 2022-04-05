@@ -64,7 +64,10 @@ The table below indicates how and what segment of the SAF Actions version number
       - Ex: `git push origin :refs/tags/<tagNameMajor>`
     - Re-add the major release tag (ex tag name major: `v1`) to reference the latest SAF Action semantic version tag. You can use the same annotation. Notice this includes a force flag: `-f`.
        - Ex: `git tag -f -a -m "Using SAF CLI verion v1.0.6" <tagNameMajor>`
-    - Push the tags to the remote repository. Branch should be `main`. `git push --atomic origin <branch name> <tagNameFull> <tagNameMajor>`
+    - Push the tags to the remote repository. `git push --atomic origin main <tagNameFull> <tagNameMajor>`
+    - If you receive an error when pushing the tag, try pushing individually with: 
+       - `git push origin tag <tagNameFull>`
+       - `git push origin tag <tagNameMajor>`
 
   **b. For updating MAJOR version change:**
   - Create a release tag with annotations by doing the following. The annotation will be displayed in the release notes.
