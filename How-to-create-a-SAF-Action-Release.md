@@ -1,4 +1,4 @@
-The SAF Action allows the automation of building, testing, and deployment of the SA CLI pipeline. 
+The SAF Action allows the automation of building, testing, and deployment of the SAF CLI pipeline. 
 To create a release of the SAF Action so that it includes the latest SAF CLI node module dependency, new updates or functionality, following the instruction posted here. 
 
 These instructions ensures that the latest dependencies, or any changes are included, and the appropriate tags when making a release are specified.
