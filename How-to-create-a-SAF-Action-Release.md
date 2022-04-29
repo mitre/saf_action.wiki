@@ -46,7 +46,7 @@ The table below indicates how and what segment of the SAF Actions version number
    - add changes: `git add .`
    ![image](https://user-images.githubusercontent.com/13986875/157324362-d89bbefd-61bd-4f58-9e8c-6e980e74eaf6.png)
 
-   - commit changes: `git commit -m "Updated node modules to use new SAF CLI version and updated SAF Action version number"`
+   - commit changes: `git commit -s -m "Updated node modules to use new SAF CLI version and updated SAF Action version number"`
    
    ![image](https://user-images.githubusercontent.com/13986875/157331415-5ffc8590-cf72-4159-9567-e269a0a537fa.png)
 
