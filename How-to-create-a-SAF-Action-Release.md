@@ -59,11 +59,11 @@ The table below indicates how and what segment of the SAF Actions version number
   - Create a release tag with annotations by doing the following. The annotation will be displayed in the release notes.
     - (You can view SAF Action tags by writing `git tag`)
     - Add the new release tag from step 2 (ex tag name full: `v1.2.1`) with an annotation. This tag name full is the new version of the SAF Action, and is only required to have the same major version number as the SAF CLI, but can have different minor or patch numbers.
-      - Ex: `git tag -a -m "Using SAF CLI verion v1.0.6" <tagNameFull>`
+      - Ex: `git tag -a -m "Using SAF CLI version v1.0.6" <tagNameFull>`
     - Delete previous major release tag (ex tag name major: `v1`) by running
       - Ex: `git push origin :refs/tags/<tagNameMajor>`
     - Re-add the major release tag (ex tag name major: `v1`) to reference the latest SAF Action semantic version tag. You can use the same annotation. Notice this includes a force flag: `-f`.
-       - Ex: `git tag -f -a -m "Using SAF CLI verion v1.0.6" <tagNameMajor>`
+       - Ex: `git tag -f -a -m "Using SAF CLI version v1.0.6" <tagNameMajor>`
     - Push the tags to the remote repository. `git push --atomic origin main <tagNameFull> <tagNameMajor>`
     - If you receive an error when pushing the tag, try pushing individually with: 
        - `git push origin tag <tagNameFull>`
