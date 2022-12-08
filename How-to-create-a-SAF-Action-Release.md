@@ -41,7 +41,7 @@ The table below indicates how and what segment of the SAF Actions version number
      ![image](https://user-images.githubusercontent.com/13986875/157323028-ada0bd6b-074d-4790-8a97-1bc420745406.png)
 
    - Rebuild node modules: `npm i`
-     ![image](https://user-images.githubusercontent.com/13986875/157323944-488e9c1e-f3ee-484f-bd30-6fd828852a77.png)
+   ![image](https://user-images.githubusercontent.com/13986875/206565262-69e8c2c0-b731-4ec7-b8c0-1bf9b70c4579.png)
 
    - add changes: `git add .`
    ![image](https://user-images.githubusercontent.com/13986875/157324362-d89bbefd-61bd-4f58-9e8c-6e980e74eaf6.png)
