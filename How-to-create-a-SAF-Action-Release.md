@@ -61,7 +61,7 @@ The table below indicates how and what segment of the SAF Actions version number
     - Add the new release tag from step 2 (ex tag name full: `v1.2.1`) with an annotation. This tag name full is the new version of the SAF Action, and is only required to have the same major version number as the SAF CLI, but can have different minor or patch numbers.
       - Ex: `git tag -a -m "Using SAF CLI version 1.0.6" <tagNameFull>`
     - Delete previous major release tag (ex tag name major: `v1`) by running
-      - Ex: `git push origin :refs/tags/<tagNameMajor>`
+      - Ex: `git push --delete origin <tagNameMajor>`
     - Re-add the major release tag (ex tag name major: `v1`) to reference the latest SAF Action semantic version tag. You can use the same annotation. Notice this includes a force flag: `-f`.
        - Ex: `git tag -f -a -m "Using SAF CLI version 1.0.6" <tagNameMajor>`
     - Push the tags to the remote repository. `git push --atomic origin main <tagNameFull> <tagNameMajor>`
