@@ -7,7 +7,7 @@ Follow the steps listed below:
 <details>
   <summary>1. Ensure you have the most recent commits to the SAF Action locally.</summary>
 
-  - If this is the first time accessing the repository run:
+  - If this is the first time accessing the [repository](https://github.com/mitre/saf_action/) run:
     - `git clone <repo>`
   - If the repository was previously cloned locally run:
     - `git pull`  
