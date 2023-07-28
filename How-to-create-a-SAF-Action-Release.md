@@ -80,7 +80,15 @@ The table below indicates how and what segment of the SAF Actions version number
 </details>
 
 <details>
-   <summary>5. Release the newly tagged version.</summary>
+   <summary>5. Check that the updated SAF Action is working.</summary>
+
+   - The test workflows will run using the code in the main branch. Check the [unit test results](https://github.com/mitre/saf_action/actions/workflows/run-tests.yml) and the [integration test results](https://github.com/mitre/saf_action/actions/workflows/example-usages.yml) to see if they pass. 
+   - If they do not pass, try to identify any issues, perhaps in dependencies or the release process. Check to see if there are any pull requests pending from dependabot. If you need to make updates, go through steps 3 and 4 again to add, commit, and tag (you can reuse the same tag but may need to delete it first) the new changes.
+   - If they pass, continue on to the next step.
+</details>
+
+<details>
+   <summary>6. Release the newly tagged version.</summary>
 
    - Wait for the `draft-release` workflow to complete.
    - Click "Releases"
