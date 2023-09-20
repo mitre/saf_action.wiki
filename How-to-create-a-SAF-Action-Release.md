@@ -90,7 +90,7 @@ The table below indicates how and what segment of the SAF Actions version number
 <details>
    <summary>6. Release the newly tagged version.</summary>
 
-   - Wait for the `draft-release` workflow to complete.
+   - Wait for the [draft-release workflow](https://github.com/mitre/saf_action/actions/workflows/draft-release.yml) to complete.
    - Click "Releases"
    - Click on the newly drafted release and click the edit button to edit the draft
    - If not already checked, check "Publish this release to the GitHub Marketplace"
