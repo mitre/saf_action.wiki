@@ -42,7 +42,7 @@ The table below indicates how and what segment of the SAF Actions version number
 
    - Rebuild node modules: `npm i`
 
-   **NOTE** If using windows the **DO NOT** use a `cmd` or `PowerShell` terminal as it includes comd and ps1 scripts to any scrip, this will cause the .github/workflows/example-usages.yml action to fail. Use the [Windows Subsystem for Linux (WSL)](https://learn.microsoft.com/en-us/windows/wsl/about) if installed.
+   **NOTE** If using windows the **DO NOT** use a `cmd` or `PowerShell` terminal as it includes (adds) `cmd` and `ps1` scripts to any script for the node modules being included, this will cause the `.github/workflows/example-usages.yml` action to fail. Use the [Windows Subsystem for Linux (WSL)](https://learn.microsoft.com/en-us/windows/wsl/about) if installed.
 
    ![image](https://user-images.githubusercontent.com/13986875/206565262-69e8c2c0-b731-4ec7-b8c0-1bf9b70c4579.png)
 
