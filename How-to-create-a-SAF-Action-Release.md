@@ -1,7 +1,7 @@
 The SAF Action allows the automation of building, testing, and deployment of the SAF CLI pipeline. 
-To create a release of the SAF Action so that it includes the latest SAF CLI node module dependency, new updates or functionality, following the instruction posted here. 
+To create a release of the SAF Action so that it includes the latest SAF CLI node module dependency, new updates or functionality, follow the instructions posted here. 
 
-These instructions ensures that the latest dependencies, or any changes are included, and the appropriate tags when making a release are specified.
+These instructions ensure that the latest dependencies or any changes are included, and the appropriate tags when making a release are specified.
 
 Follow the steps listed below:
 <details>
@@ -16,7 +16,7 @@ Follow the steps listed below:
 <details>
   <summary>2. Determine the new SAF Action version.</summary>
 
-To determine the new SAF Action version number, first identify the latest version of the SAF Action, found under the `Releases` section of the main [GitHub page](https://github.com/mitre/saf_action), then determine what segment of the version need to be incremented depending on the type of change. The SAF Action major version should correspond to the SAF CLI major version in its dependencies. Minor and patch versions need not match (SAF CLI to SAF Actions).
+To determine the new SAF Action version number, first identify the latest version of the SAF Action, found under the `Releases` section of the main [GitHub page](https://github.com/mitre/saf_action), then determine what segment of the version needs to be incremented depending on the type of change. The SAF Action major version should correspond to the SAF CLI major version in its dependencies. Minor and patch versions do not need to match (SAF CLI to SAF Actions).
 
 The SAF Action and SAF CLI versioning follow the guidelines provided [Semantic Versioning 2.0.0](https://semver.org/)
 
@@ -32,12 +32,12 @@ The table below indicates how and what segment of the SAF Actions version number
 <details>
   <summary>3. Update package.json file and node modules.</summary>
 
-  The `node_modules` directory and the `package.json` must be update to reflect modification made to the SAF Action versioning.  
+  The `node_modules` directory and the `package.json` must be updated to reflect modifications made to the SAF Action versioning.  
    - Remove the current node_modules directory: `rm -rf node_modules/*`
 
      ![image](https://user-images.githubusercontent.com/13986875/157321231-f5142eaf-bb89-4ed8-9051-39767cc0ca8a.png)
 
-   - Update `package.json` file to include the latest SAF CLI version and the new SAF Action version number that you want to release (determined in step 2). In this example we assume that the CLI Action version was update to `1.3.0`
+   - Update `package.json` file to include the latest SAF CLI version and the new SAF Action version number that you want to release (determined in step 2). In this example, we assume that the CLI Action version was updated to `1.3.0`
      ![image](https://user-images.githubusercontent.com/13986875/157323028-ada0bd6b-074d-4790-8a97-1bc420745406.png)
 
    - Rebuild node modules: `npm i`
@@ -56,7 +56,7 @@ The table below indicates how and what segment of the SAF Actions version number
 </details>
 
 <details>
-  <summary>4. Updated SAF Action version based of the following criteria.</summary>
+  <summary>4. Update SAF Action version based on the following criteria.</summary>
 
   **a. For updating MINOR or PATCH version change:**
   - Create a release tag with annotations by doing the following. The annotation will be displayed in the release notes.
@@ -101,7 +101,7 @@ The table below indicates how and what segment of the SAF Actions version number
 </details>
 
 <details>
-   <summary>Optional Information: Running Dependabot manually to detect latest dependency updates and update node modules</summary>
+   <summary>Optional Information: Running Dependabot manually to detect the latest dependency updates and update node modules</summary>
 
 1. Ensure the SAF Action has the latest version of the mitre/saf node module by manually running a dependabot check if necessary.
    - From the saf_action GitHub page, click "Insights" from the top menu bar.
