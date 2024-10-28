@@ -96,7 +96,7 @@ The table below indicates how and what segment of the SAF Actions version number
    - Wait for the [draft-release workflow](https://github.com/mitre/saf_action/actions/workflows/draft-release.yml) to complete.
    - Click "Releases"
    - Click on the newly drafted release and click the edit button to edit the draft
-   - If not already checked, check "Publish this release to the GitHub Marketplace"
+   - If not already checked, check "Publish this Action to the GitHub Marketplace"
    - Click "Publish release"
 </details>
 
