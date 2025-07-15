@@ -4,6 +4,9 @@ To create a release of the SAF Action so that it includes the latest SAF CLI nod
 These instructions ensure that the latest dependencies or any changes are included, and the appropriate tags when making a release are specified.
 
 Follow the steps listed below:
+
+NOTE: The steps below can be done by running the `release.sh` script. If that does not work for you, follow the instructions below manually.
+
 <details>
   <summary>1. Ensure you have the most recent commits to the SAF Action locally.</summary>
 
